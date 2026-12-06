@@ -2,6 +2,8 @@
 
 Mock front-end interview for interns, run entirely in the terminal inside Claude Code / CodeMie Claude Code.
 
+The plugin only asks questions and records answers. It doesn't show scores or correct answers. You send the transcript to your mentor, who scores it with the separate mentor plugin (`interview-mentor`, private repo).
+
 ## Use
 
 ```
@@ -9,7 +11,7 @@ Mock front-end interview for interns, run entirely in the terminal inside Claude
 /interview React, CSS # preselect topics
 ```
 
-Flow: choose topics (and optionally difficulty) → answer questions one by one → get `interview-report-<name>-<date>.md` in the current folder with each answer, the best answer, a 0-3 score and feedback.
+Flow: choose topics (and optionally difficulty) → answer the questions one by one → get `interview-transcript-<name>-<date>.md` in the current folder → send that file to your mentor.
 
 ## Install (for interns)
 
@@ -27,19 +29,19 @@ Requires `python3` (standard library only, no packages to install).
 ## Install (local test)
 
 ```
-claude --plugin-dir /path/to/interview-plugin
+claude --plugin-dir /path/to/interview_plugin
 ```
-
-## Note
-
-`data/question-bank.xlsx` is based on internal EPAM KB content. Keep the repository private or internal.
 
 ## Updating questions
 
-Replace `data/question-bank.xlsx` with a new version. Keep the `Question Bank` sheet and these columns: ID, Skill, Topic, Type, Difficulty, Question, Expected answer / key points, Follow-up. New skills appear in the menu automatically.
+`data/questions.json` holds questions only, no expected answers. It is generated from the master Excel file in the mentor repo:
 
-To test with another file without replacing it: `INTERVIEW_QUESTION_BANK=/path/file.xlsx`.
+```
+python3 -I scripts/question_bank.py export-questions --out /path/to/interview_plugin/data/questions.json   # run in the mentor repo
+```
+
+Don't edit it by hand. To test with another file: `INTERVIEW_QUESTIONS=/path/questions.json`.
 
 ## Scripts
 
-`scripts/question_bank.py` has three commands: `skills`, `questions --skills A,B [--difficulty Basic,Core]`, `answers --ids Q001,Q002`. Expected answers are only fetched after the interview ends so the intern never sees them early.
+`scripts/question_bank.py` has two commands: `skills` and `questions --skills A,B [--difficulty Basic,Core]`.

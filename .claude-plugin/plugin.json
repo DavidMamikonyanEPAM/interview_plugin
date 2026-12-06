@@ -1,7 +1,7 @@
 {
   "name": "interview",
-  "version": "0.1.0",
-  "description": "Mock interview for interns: pick topics, answer questions from the Excel question bank, get an AI-scored report.",
+  "version": "0.2.0",
+  "description": "Mock interview for interns: pick topics, answer questions, get a transcript to send to your mentor for scoring.",
   "author": {
     "name": "David Mamikonyan",
     "email": "david_mamikonyan@epam.com"

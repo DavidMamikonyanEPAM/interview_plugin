@@ -1,0 +1,3809 @@
+[
+ {
+  "id": "Q001",
+  "skill": "HTML",
+  "topic": "Page structure",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is the minimal structure of a valid HTML5 document?",
+  "followup": "What happens if the doctype is missing (quirks mode)?"
+ },
+ {
+  "id": "Q002",
+  "skill": "HTML",
+  "topic": "DOM structure",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "How does the browser turn HTML into the DOM? What is the tree model?",
+  "followup": "How does the DOM differ from the HTML source after JS runs?"
+ },
+ {
+  "id": "Q003",
+  "skill": "HTML",
+  "topic": "Semantic tags",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Why use semantic HTML5 tags (header, nav, main, article, section, aside, footer) instead of divs?",
+  "followup": "When would you pick <article> over <section>?"
+ },
+ {
+  "id": "Q004",
+  "skill": "HTML",
+  "topic": "Metadata, Styles, Scripts",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What does <meta name=\"viewport\"> do and why is it needed?",
+  "followup": ""
+ },
+ {
+  "id": "Q005",
+  "skill": "HTML",
+  "topic": "Metadata, Styles, Scripts",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain the difference between <script>, <script async> and <script defer>.",
+  "followup": "Where would you put an analytics script vs. your app bundle?"
+ },
+ {
+  "id": "Q006",
+  "skill": "HTML",
+  "topic": "Metadata, Styles, Scripts",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What are the ways to include CSS in a page and their trade-offs?",
+  "followup": ""
+ },
+ {
+  "id": "Q007",
+  "skill": "HTML",
+  "topic": "Forms & Inputs",
+  "type": "Practical",
+  "difficulty": "Core",
+  "question": "Build a login form with proper labels, input types and built-in validation.",
+  "followup": "What's the difference between button type=submit and type=button?"
+ },
+ {
+  "id": "Q008",
+  "skill": "HTML",
+  "topic": "Forms & Inputs",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Name HTML5 input types and the benefit they bring.",
+  "followup": ""
+ },
+ {
+  "id": "Q009",
+  "skill": "HTML",
+  "topic": "Tables",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Which tags and attributes structure an accessible table?",
+  "followup": ""
+ },
+ {
+  "id": "Q010",
+  "skill": "HTML",
+  "topic": "Attributes",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What's the difference between global attributes like id, class, data-*, hidden, tabindex?",
+  "followup": ""
+ },
+ {
+  "id": "Q011",
+  "skill": "HTML",
+  "topic": "Semantic elements",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Name HTML5 semantic elements and where you'd use them.",
+  "followup": ""
+ },
+ {
+  "id": "Q012",
+  "skill": "HTML",
+  "topic": "Validation",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "How do you check HTML markup validity?",
+  "followup": ""
+ },
+ {
+  "id": "Q013",
+  "skill": "HTML",
+  "topic": "DOM interfaces",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Where are EventTarget, Node, Element, HTMLElement and HTMLInputElement used? How are they related?",
+  "followup": ""
+ },
+ {
+  "id": "Q014",
+  "skill": "HTML",
+  "topic": "dataset",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "What is the dataset attribute? Read and write data-* attributes from JS.",
+  "followup": ""
+ },
+ {
+  "id": "Q015",
+  "skill": "HTML",
+  "topic": "async/defer",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Describe how async and defer attributes work on <script>.",
+  "followup": ""
+ },
+ {
+  "id": "Q016",
+  "skill": "HTML",
+  "topic": "SVG",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "Draw a simple image (e.g., a circle inside a square) using <svg>.",
+  "followup": ""
+ },
+ {
+  "id": "Q017",
+  "skill": "HTML",
+  "topic": "Canvas vs SVG",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Difference between <canvas> and <svg>; when to use each?",
+  "followup": ""
+ },
+ {
+  "id": "Q018",
+  "skill": "HTML",
+  "topic": "Doctype",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is <!DOCTYPE> and why is it needed?",
+  "followup": ""
+ },
+ {
+  "id": "Q019",
+  "skill": "HTML",
+  "topic": "Head",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is <head> for and which tags can it contain?",
+  "followup": ""
+ },
+ {
+  "id": "Q020",
+  "skill": "HTML",
+  "topic": "Forms",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "HTML form basics: how is data sent and what attributes matter?",
+  "followup": ""
+ },
+ {
+  "id": "Q021",
+  "skill": "HTML",
+  "topic": "Media",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "How do you work with <video>/<audio> tags?",
+  "followup": ""
+ },
+ {
+  "id": "Q022",
+  "skill": "HTML",
+  "topic": "URLs",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Relative vs absolute URL — examples?",
+  "followup": ""
+ },
+ {
+  "id": "Q023",
+  "skill": "HTML",
+  "topic": "Responsive images",
+  "type": "Practical",
+  "difficulty": "Core",
+  "question": "How do you serve responsive images?",
+  "followup": ""
+ },
+ {
+  "id": "Q024",
+  "skill": "HTML",
+  "topic": "Attributes vs properties",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain the difference between element attributes and DOM properties.",
+  "followup": ""
+ },
+ {
+  "id": "Q025",
+  "skill": "HTML",
+  "topic": "DOM navigation",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Difference between childNodes vs children, parentNode vs parentElement, firstChild vs firstElementChild, nextSibling vs nextElementSibling?",
+  "followup": ""
+ },
+ {
+  "id": "Q026",
+  "skill": "HTML",
+  "topic": "DOM events",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is a DOM event? Name at least five events.",
+  "followup": ""
+ },
+ {
+  "id": "Q027",
+  "skill": "HTML",
+  "topic": "Mouse events",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Differences between click, mousedown, mouseup, mouseover and mouseenter?",
+  "followup": ""
+ },
+ {
+  "id": "Q028",
+  "skill": "HTML",
+  "topic": "Drag & drop",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Basics of the drag and drop API.",
+  "followup": ""
+ },
+ {
+  "id": "Q029",
+  "skill": "HTML",
+  "topic": "Event propagation",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Describe the three phases of DOM event propagation.",
+  "followup": ""
+ },
+ {
+  "id": "Q030",
+  "skill": "Frontend Web Accessibility",
+  "topic": "a11y specifications",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is WCAG and what do the POUR principles stand for?",
+  "followup": ""
+ },
+ {
+  "id": "Q031",
+  "skill": "Frontend Web Accessibility",
+  "topic": "Semantic tags and roles",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is ARIA and what is the 'first rule of ARIA'?",
+  "followup": "Give an example where ARIA is necessary (e.g., aria-expanded on a custom disclosure)."
+ },
+ {
+  "id": "Q032",
+  "skill": "Frontend Web Accessibility",
+  "topic": "Assistive Technology",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "How would you check a page works for keyboard-only users?",
+  "followup": ""
+ },
+ {
+  "id": "Q033",
+  "skill": "Frontend Web Accessibility",
+  "topic": "Testing tools",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "Which tools would you use to test accessibility?",
+  "followup": ""
+ },
+ {
+  "id": "Q034",
+  "skill": "Frontend Web Accessibility",
+  "topic": "Semantic tags and roles",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Why is a <div onclick> worse than a <button>?",
+  "followup": ""
+ },
+ {
+  "id": "Q035",
+  "skill": "Frontend Web Accessibility",
+  "topic": "a11y specifications",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What makes good alt text, and when should alt be empty?",
+  "followup": ""
+ },
+ {
+  "id": "Q036",
+  "skill": "CSS",
+  "topic": "Fundamentals",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Explain the box model and box-sizing: border-box.",
+  "followup": ""
+ },
+ {
+  "id": "Q037",
+  "skill": "CSS",
+  "topic": "Fundamentals",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "How is specificity calculated and how does the cascade resolve conflicts?",
+  "followup": "Compute specificity of '#nav .item a:hover'."
+ },
+ {
+  "id": "Q038",
+  "skill": "CSS",
+  "topic": "Positioning",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain static, relative, absolute, fixed and sticky positioning.",
+  "followup": ""
+ },
+ {
+  "id": "Q039",
+  "skill": "CSS",
+  "topic": "Overflow & z-index",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Why might z-index: 9999 not put an element on top?",
+  "followup": ""
+ },
+ {
+  "id": "Q040",
+  "skill": "CSS",
+  "topic": "Flexbox",
+  "type": "Practical",
+  "difficulty": "Core",
+  "question": "Center an element horizontally and vertically in a container with Flexbox and with Grid.",
+  "followup": ""
+ },
+ {
+  "id": "Q041",
+  "skill": "CSS",
+  "topic": "Flexbox",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain flex-grow, flex-shrink and flex-basis (the flex shorthand).",
+  "followup": "What does flex: none do?"
+ },
+ {
+  "id": "Q042",
+  "skill": "CSS",
+  "topic": "Grid",
+  "type": "Practical",
+  "difficulty": "Core",
+  "question": "Build a responsive card grid without media queries.",
+  "followup": ""
+ },
+ {
+  "id": "Q043",
+  "skill": "CSS",
+  "topic": "Flex vs Grid",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "When do you choose Flexbox vs Grid?",
+  "followup": ""
+ },
+ {
+  "id": "Q044",
+  "skill": "CSS",
+  "topic": "Custom properties",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "How do CSS custom properties differ from preprocessor variables?",
+  "followup": "Implement light/dark theming with custom properties."
+ },
+ {
+  "id": "Q045",
+  "skill": "CSS",
+  "topic": "Logical functions",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What do min(), max() and clamp() do? Give a fluid typography example.",
+  "followup": ""
+ },
+ {
+  "id": "Q046",
+  "skill": "CSS",
+  "topic": "Performance / Core Web Vitals",
+  "type": "Theory",
+  "difficulty": "Stretch",
+  "question": "Which CSS properties are cheap to animate and which cause layout or paint?",
+  "followup": ""
+ },
+ {
+  "id": "Q047",
+  "skill": "CSS",
+  "topic": "Font loading",
+  "type": "Theory",
+  "difficulty": "Stretch",
+  "question": "What font loading strategies do you know?",
+  "followup": ""
+ },
+ {
+  "id": "Q048",
+  "skill": "CSS",
+  "topic": "Aspect-ratio / content-visibility",
+  "type": "Theory",
+  "difficulty": "Stretch",
+  "question": "What problems do aspect-ratio and content-visibility + contain-intrinsic-size solve?",
+  "followup": ""
+ },
+ {
+  "id": "Q049",
+  "skill": "CSS",
+  "topic": "Browser compatibility",
+  "type": "Practical",
+  "difficulty": "Core",
+  "question": "How do you handle a CSS feature not supported in a target browser?",
+  "followup": ""
+ },
+ {
+  "id": "Q050",
+  "skill": "CSS",
+  "topic": "Document flow",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Describe normal document flow.",
+  "followup": ""
+ },
+ {
+  "id": "Q051",
+  "skill": "CSS",
+  "topic": "Centering",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "Explain at least 2 ways to center a modal horizontally and vertically.",
+  "followup": ""
+ },
+ {
+  "id": "Q052",
+  "skill": "CSS",
+  "topic": "Best practices",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Describe best practices for writing CSS.",
+  "followup": ""
+ },
+ {
+  "id": "Q053",
+  "skill": "CSS",
+  "topic": "Fixed vs adaptive",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Fixed vs adaptive vs responsive design?",
+  "followup": ""
+ },
+ {
+  "id": "Q054",
+  "skill": "CSS",
+  "topic": "Layout without flex/grid",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "How would you make a layout without flexbox or grid?",
+  "followup": ""
+ },
+ {
+  "id": "Q055",
+  "skill": "CSS",
+  "topic": "Floats",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Explain floating and how to clear floats.",
+  "followup": ""
+ },
+ {
+  "id": "Q056",
+  "skill": "CSS",
+  "topic": "Media queries",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "Explain @media: which data can you query and give an example.",
+  "followup": ""
+ },
+ {
+  "id": "Q057",
+  "skill": "CSS",
+  "topic": "Preprocessors",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Benefits of preprocessors — which do you prefer and why?",
+  "followup": ""
+ },
+ {
+  "id": "Q058",
+  "skill": "CSS",
+  "topic": "Specificity",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain CSS specificity.",
+  "followup": ""
+ },
+ {
+  "id": "Q059",
+  "skill": "CSS",
+  "topic": "z-index",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain how z-index works.",
+  "followup": ""
+ },
+ {
+  "id": "Q060",
+  "skill": "CSS",
+  "topic": "Grid",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "When and how do you use display: grid?",
+  "followup": ""
+ },
+ {
+  "id": "Q061",
+  "skill": "CSS",
+  "topic": "Flexbox",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Explain the basics of flexbox.",
+  "followup": ""
+ },
+ {
+  "id": "Q062",
+  "skill": "CSS",
+  "topic": "Box model",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Describe the CSS box model.",
+  "followup": ""
+ },
+ {
+  "id": "Q063",
+  "skill": "CSS",
+  "topic": "Units",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "List main CSS units and when to use them.",
+  "followup": ""
+ },
+ {
+  "id": "Q064",
+  "skill": "CSS",
+  "topic": "Margin collapsing",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain margin collapsing.",
+  "followup": ""
+ },
+ {
+  "id": "Q065",
+  "skill": "CSS",
+  "topic": "Block vs inline",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Block vs inline vs inline-block elements?",
+  "followup": ""
+ },
+ {
+  "id": "Q066",
+  "skill": "CSS",
+  "topic": "Pseudo-classes vs elements",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Difference between pseudo-classes and pseudo-elements?",
+  "followup": ""
+ },
+ {
+  "id": "Q067",
+  "skill": "CSS",
+  "topic": "Applying styles",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Three main ways to apply CSS to a page?",
+  "followup": ""
+ },
+ {
+  "id": "Q068",
+  "skill": "CSS",
+  "topic": "Selectors",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What does the selector '#container .block1.gray:hover:after' mean?",
+  "followup": ""
+ },
+ {
+  "id": "Q069",
+  "skill": "JavaScript",
+  "topic": "Data types",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "List JavaScript data types. What's the difference between primitives and objects?",
+  "followup": "Why does typeof null return 'object'?"
+ },
+ {
+  "id": "Q070",
+  "skill": "JavaScript",
+  "topic": "Objects – built-in methods",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "Iterate over an object's keys and values in three different ways.",
+  "followup": ""
+ },
+ {
+  "id": "Q071",
+  "skill": "JavaScript",
+  "topic": "Objects – static methods",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What do Object.assign, Object.freeze, Object.create and Object.fromEntries do?",
+  "followup": "Is Object.freeze deep?"
+ },
+ {
+  "id": "Q072",
+  "skill": "JavaScript",
+  "topic": "Arrays – copy/modify",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "Show ways to copy an array and copy part of it. Which mutate the original?",
+  "followup": ""
+ },
+ {
+  "id": "Q073",
+  "skill": "JavaScript",
+  "topic": "Arrays – iterating, sorting, filtering",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Sort an array of users by age, then by name. What's the default sort pitfall?",
+  "followup": ""
+ },
+ {
+  "id": "Q074",
+  "skill": "JavaScript",
+  "topic": "Arrays – iterating",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Using map/filter/reduce, return total price of in-stock items.",
+  "followup": ""
+ },
+ {
+  "id": "Q075",
+  "skill": "JavaScript",
+  "topic": "Hash vs Array performance",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "When is an object/Map lookup better than array search?",
+  "followup": ""
+ },
+ {
+  "id": "Q076",
+  "skill": "JavaScript",
+  "topic": "Scope",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Explain global, function and block scope; var vs let vs const.",
+  "followup": ""
+ },
+ {
+  "id": "Q077",
+  "skill": "JavaScript",
+  "topic": "Function parameters",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Is JavaScript pass-by-value or pass-by-reference?",
+  "followup": ""
+ },
+ {
+  "id": "Q078",
+  "skill": "JavaScript",
+  "topic": "ECMAScript – spread/rest/destructuring",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "Use destructuring with defaults and rest to extract fields from a config object.",
+  "followup": ""
+ },
+ {
+  "id": "Q079",
+  "skill": "JavaScript",
+  "topic": "ECMAScript – arguments vs rest",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Compare the arguments object with rest parameters.",
+  "followup": ""
+ },
+ {
+  "id": "Q080",
+  "skill": "JavaScript",
+  "topic": "Loops",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Compare for...of, for...in and forEach.",
+  "followup": ""
+ },
+ {
+  "id": "Q081",
+  "skill": "JavaScript",
+  "topic": "Hoisting",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What will this log and why: console.log(a); var a = 1; console.log(b); let b = 2;",
+  "followup": ""
+ },
+ {
+  "id": "Q082",
+  "skill": "JavaScript",
+  "topic": "Type conversion",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain implicit conversion: [] + {}, '5' - 2, '5' + 2, truthy/falsy values.",
+  "followup": ""
+ },
+ {
+  "id": "Q083",
+  "skill": "JavaScript",
+  "topic": "Strict comparison",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Compare == and ===. When, if ever, would you use ==?",
+  "followup": ""
+ },
+ {
+  "id": "Q084",
+  "skill": "JavaScript",
+  "topic": "this",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "How is 'this' determined? Cover method call, plain call, arrow function, new, call/apply/bind.",
+  "followup": "Why does passing obj.method as a callback lose 'this'?"
+ },
+ {
+  "id": "Q085",
+  "skill": "JavaScript",
+  "topic": "call/apply/bind",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Difference between call, apply and bind? Implement a simple bind polyfill.",
+  "followup": ""
+ },
+ {
+  "id": "Q086",
+  "skill": "JavaScript",
+  "topic": "Functional patterns – IIFE, callbacks",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is an IIFE and why was it used? What is callback hell?",
+  "followup": ""
+ },
+ {
+  "id": "Q087",
+  "skill": "JavaScript",
+  "topic": "Closures",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "What is a closure? Write a counter factory with private state.",
+  "followup": "Classic: for (var i...) setTimeout — what logs and how to fix?"
+ },
+ {
+  "id": "Q088",
+  "skill": "JavaScript",
+  "topic": "Lexical environment",
+  "type": "Theory",
+  "difficulty": "Stretch",
+  "question": "Explain the difference between scope and execution context / lexical environment.",
+  "followup": ""
+ },
+ {
+  "id": "Q089",
+  "skill": "JavaScript",
+  "topic": "OOP – new / constructors",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What does the new keyword do step by step?",
+  "followup": ""
+ },
+ {
+  "id": "Q090",
+  "skill": "JavaScript",
+  "topic": "OOP – private/static members",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "How do you create private and static members (pre-ES2022 and modern)?",
+  "followup": ""
+ },
+ {
+  "id": "Q091",
+  "skill": "JavaScript",
+  "topic": "Prototypal inheritance",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain __proto__ vs prototype and the prototype chain lookup.",
+  "followup": ""
+ },
+ {
+  "id": "Q092",
+  "skill": "JavaScript",
+  "topic": "ES Classes",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Create class Animal and subclass Dog with extends, super and a getter. What happens under the hood?",
+  "followup": ""
+ },
+ {
+  "id": "Q093",
+  "skill": "JavaScript",
+  "topic": "Functional inheritance / mixins",
+  "type": "Theory",
+  "difficulty": "Stretch",
+  "question": "What is a mixin and how does it compare to inheritance?",
+  "followup": ""
+ },
+ {
+  "id": "Q094",
+  "skill": "JavaScript",
+  "topic": "Regular expressions",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Write a regex to validate a simple date 'YYYY-MM-DD' and extract parts.",
+  "followup": ""
+ },
+ {
+  "id": "Q095",
+  "skill": "JavaScript",
+  "topic": "Data types – Symbol, Map/Set, Weak*",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "When would you use Map/Set over objects/arrays? What are WeakMap/WeakSet for?",
+  "followup": ""
+ },
+ {
+  "id": "Q096",
+  "skill": "JavaScript",
+  "topic": "Errors",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Create a custom ValidationError and handle it differently from other errors.",
+  "followup": ""
+ },
+ {
+  "id": "Q097",
+  "skill": "JavaScript",
+  "topic": "Promises",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Convert a callback-based function to a Promise (promisify) and chain it.",
+  "followup": ""
+ },
+ {
+  "id": "Q098",
+  "skill": "JavaScript",
+  "topic": "Promises",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Compare Promise.all, allSettled, race and any.",
+  "followup": ""
+ },
+ {
+  "id": "Q099",
+  "skill": "JavaScript",
+  "topic": "Event loop / async",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Predict the output: console.log(1); setTimeout(()=>console.log(2)); Promise.resolve().then(()=>console.log(3)); console.log(4);",
+  "followup": ""
+ },
+ {
+  "id": "Q100",
+  "skill": "JavaScript",
+  "topic": "async/await",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Rewrite a promise chain with async/await and add error handling. How do you run requests in parallel?",
+  "followup": ""
+ },
+ {
+  "id": "Q101",
+  "skill": "JavaScript",
+  "topic": "Iterators & generators",
+  "type": "Coding",
+  "difficulty": "Stretch",
+  "question": "Make a custom object iterable and write a generator for a range.",
+  "followup": ""
+ },
+ {
+  "id": "Q102",
+  "skill": "JavaScript",
+  "topic": "Hoisting",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "Explain hoisting and show it in code.",
+  "followup": ""
+ },
+ {
+  "id": "Q103",
+  "skill": "JavaScript",
+  "topic": "Closures",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Explain closures with a code example.",
+  "followup": ""
+ },
+ {
+  "id": "Q104",
+  "skill": "JavaScript",
+  "topic": "Closures & encapsulation",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Why do we use closures? How are they connected with encapsulation and IIFE?",
+  "followup": ""
+ },
+ {
+  "id": "Q105",
+  "skill": "JavaScript",
+  "topic": "this",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Explain 'this' in regular vs arrow functions with examples.",
+  "followup": ""
+ },
+ {
+  "id": "Q106",
+  "skill": "JavaScript",
+  "topic": "new",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "How does the new keyword work?",
+  "followup": ""
+ },
+ {
+  "id": "Q107",
+  "skill": "JavaScript",
+  "topic": "Comparison algorithm",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Describe the comparison algorithm (==, ===, Object.is).",
+  "followup": ""
+ },
+ {
+  "id": "Q108",
+  "skill": "JavaScript",
+  "topic": "Operator precedence",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Explain operator precedence with an example.",
+  "followup": ""
+ },
+ {
+  "id": "Q109",
+  "skill": "JavaScript",
+  "topic": "Type conversion & operators",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Explain type auto-conversion; what are unary, binary and ternary operators?",
+  "followup": ""
+ },
+ {
+  "id": "Q110",
+  "skill": "JavaScript",
+  "topic": "typeof vs instanceof",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "typeof vs instanceof — show the difference in examples.",
+  "followup": ""
+ },
+ {
+  "id": "Q111",
+  "skill": "JavaScript",
+  "topic": "Prototype inheritance",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Implement prototype inheritance; what are pros and cons?",
+  "followup": ""
+ },
+ {
+  "id": "Q112",
+  "skill": "JavaScript",
+  "topic": "Primitive vs reference",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "Primitive vs reference types; pass by value vs pass by reference — with example.",
+  "followup": ""
+ },
+ {
+  "id": "Q113",
+  "skill": "JavaScript",
+  "topic": "Promises vs async/await",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "What is a Promise and why use it? Show equivalent code with Promise chains and async/await.",
+  "followup": ""
+ },
+ {
+  "id": "Q114",
+  "skill": "JavaScript",
+  "topic": "Fetch API",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "How does the Fetch API work? Handle errors and cancellation.",
+  "followup": ""
+ },
+ {
+  "id": "Q115",
+  "skill": "JavaScript",
+  "topic": "Iteration protocols",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "for...in vs for...of; what is Symbol.iterator? Create a custom iterator.",
+  "followup": ""
+ },
+ {
+  "id": "Q116",
+  "skill": "JavaScript",
+  "topic": "Iterators vs generators",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Iterators vs generators — basic differences.",
+  "followup": ""
+ },
+ {
+  "id": "Q117",
+  "skill": "JavaScript",
+  "topic": "Property descriptors",
+  "type": "Theory",
+  "difficulty": "Stretch",
+  "question": "What are object property descriptors? How does for...in decide what to iterate?",
+  "followup": ""
+ },
+ {
+  "id": "Q118",
+  "skill": "JavaScript",
+  "topic": "Rest / destructuring",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "Use the rest operator when destructuring object properties.",
+  "followup": ""
+ },
+ {
+  "id": "Q119",
+  "skill": "JavaScript",
+  "topic": "Errors",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Throw, catch and create custom errors.",
+  "followup": ""
+ },
+ {
+  "id": "Q120",
+  "skill": "JavaScript",
+  "topic": "Immutability",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What are immutable types and how does immutability work under the hood?",
+  "followup": ""
+ },
+ {
+  "id": "Q121",
+  "skill": "JavaScript",
+  "topic": "Function patterns",
+  "type": "Coding",
+  "difficulty": "Stretch",
+  "question": "Implement function patterns: memoize, curry, chaining, pipe.",
+  "followup": ""
+ },
+ {
+  "id": "Q122",
+  "skill": "JavaScript",
+  "topic": "Private properties",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "How do you create private properties in a class? Show the WeakMap pattern.",
+  "followup": ""
+ },
+ {
+  "id": "Q123",
+  "skill": "TypeScript",
+  "topic": "Primitive types",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Difference between any and unknown? When to use never?",
+  "followup": ""
+ },
+ {
+  "id": "Q124",
+  "skill": "TypeScript",
+  "topic": "Enums",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What pitfalls do numeric enums have, and what alternatives exist?",
+  "followup": ""
+ },
+ {
+  "id": "Q125",
+  "skill": "TypeScript",
+  "topic": "Interfaces vs Types",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Interface vs type alias — when do you pick which?",
+  "followup": ""
+ },
+ {
+  "id": "Q126",
+  "skill": "TypeScript",
+  "topic": "Generics",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Write a generic function getProp<T, K extends keyof T>(obj: T, key: K): T[K].",
+  "followup": ""
+ },
+ {
+  "id": "Q127",
+  "skill": "TypeScript",
+  "topic": "Utility types",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain Partial, Pick, Omit, Record, ReturnType and Parameters.",
+  "followup": ""
+ },
+ {
+  "id": "Q128",
+  "skill": "TypeScript",
+  "topic": "Type narrowing",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Implement a discriminated union for Shape and an exhaustive switch.",
+  "followup": ""
+ },
+ {
+  "id": "Q129",
+  "skill": "TypeScript",
+  "topic": "Functions",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "How do you type function overloads and 'this' in a function?",
+  "followup": ""
+ },
+ {
+  "id": "Q130",
+  "skill": "TypeScript",
+  "topic": "Classes",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain abstract classes, access modifiers and the override keyword.",
+  "followup": ""
+ },
+ {
+  "id": "Q131",
+  "skill": "TypeScript",
+  "topic": "TS Config",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What does 'strict' turn on and why is strictNullChecks important?",
+  "followup": ""
+ },
+ {
+  "id": "Q132",
+  "skill": "TypeScript",
+  "topic": "Type manipulation",
+  "type": "Coding",
+  "difficulty": "Stretch",
+  "question": "Write a mapped type that makes all properties of T readonly and nullable.",
+  "followup": ""
+ },
+ {
+  "id": "Q133",
+  "skill": "TypeScript",
+  "topic": "Decorators",
+  "type": "Theory",
+  "difficulty": "Stretch",
+  "question": "What are decorators and in what order are they evaluated/executed?",
+  "followup": ""
+ },
+ {
+  "id": "Q134",
+  "skill": "TypeScript",
+  "topic": "Modules / compiler",
+  "type": "Theory",
+  "difficulty": "Stretch",
+  "question": "What do isolatedModules, path aliases and incremental builds do?",
+  "followup": ""
+ },
+ {
+  "id": "Q135",
+  "skill": "TypeScript",
+  "topic": "Basics",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is TypeScript and what are its advantages?",
+  "followup": ""
+ },
+ {
+  "id": "Q136",
+  "skill": "TypeScript",
+  "topic": "tsconfig",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What do you configure in tsconfig.json?",
+  "followup": ""
+ },
+ {
+  "id": "Q137",
+  "skill": "TypeScript",
+  "topic": "Primitives",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "List TypeScript primitives and built-in types.",
+  "followup": ""
+ },
+ {
+  "id": "Q138",
+  "skill": "TypeScript",
+  "topic": "Assertions & inference",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Type assertions vs type inference?",
+  "followup": ""
+ },
+ {
+  "id": "Q139",
+  "skill": "TypeScript",
+  "topic": "Unions & intersections",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Explain union (|) and intersection (&) types.",
+  "followup": ""
+ },
+ {
+  "id": "Q140",
+  "skill": "TypeScript",
+  "topic": "any / unknown / never",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "Using any, unknown and never — give examples.",
+  "followup": ""
+ },
+ {
+  "id": "Q141",
+  "skill": "TypeScript",
+  "topic": "Tuples",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is a tuple and use cases?",
+  "followup": ""
+ },
+ {
+  "id": "Q142",
+  "skill": "TypeScript",
+  "topic": "Functions",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Functions in TS — how do they differ from ES6 functions?",
+  "followup": ""
+ },
+ {
+  "id": "Q143",
+  "skill": "TypeScript",
+  "topic": "Enums",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Numeric vs string enums.",
+  "followup": ""
+ },
+ {
+  "id": "Q144",
+  "skill": "TypeScript",
+  "topic": "Interfaces",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "What is an interface? How do you define and extend it?",
+  "followup": ""
+ },
+ {
+  "id": "Q145",
+  "skill": "TypeScript",
+  "topic": "Type alias vs interface",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is a type alias? Differences from interfaces?",
+  "followup": ""
+ },
+ {
+  "id": "Q146",
+  "skill": "TypeScript",
+  "topic": "Classes vs interfaces",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Classes vs interfaces — differences?",
+  "followup": ""
+ },
+ {
+  "id": "Q147",
+  "skill": "TypeScript",
+  "topic": "Access modifiers",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What are access modifiers and how do they differ?",
+  "followup": ""
+ },
+ {
+  "id": "Q148",
+  "skill": "TypeScript",
+  "topic": "Static members",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "How do static class properties work?",
+  "followup": ""
+ },
+ {
+  "id": "Q149",
+  "skill": "TypeScript",
+  "topic": "Abstract classes",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Abstract classes — use cases?",
+  "followup": ""
+ },
+ {
+  "id": "Q150",
+  "skill": "TypeScript",
+  "topic": "Template literal types",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "What are template literal types? Example.",
+  "followup": ""
+ },
+ {
+  "id": "Q151",
+  "skill": "TypeScript",
+  "topic": "?. vs ??",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Difference between optional chaining and nullish coalescing?",
+  "followup": ""
+ },
+ {
+  "id": "Q152",
+  "skill": "TypeScript",
+  "topic": "keyof",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "keyof type operator — use cases.",
+  "followup": ""
+ },
+ {
+  "id": "Q153",
+  "skill": "TypeScript",
+  "topic": "Decorators",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What are decorators and what can you attach them to?",
+  "followup": ""
+ },
+ {
+  "id": "Q154",
+  "skill": "TypeScript",
+  "topic": "Decorator factories",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "What is a decorator factory? Example.",
+  "followup": ""
+ },
+ {
+  "id": "Q155",
+  "skill": "TypeScript",
+  "topic": "Generics",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "What are generics and why use them? Example.",
+  "followup": ""
+ },
+ {
+  "id": "Q156",
+  "skill": "TypeScript",
+  "topic": "Utility types",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Which utility types do you know? Describe Record, Partial, Readonly, Required and others.",
+  "followup": ""
+ },
+ {
+  "id": "Q157",
+  "skill": "TypeScript",
+  "topic": "Namespaces",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What is a namespace? Difference from ES modules?",
+  "followup": ""
+ },
+ {
+  "id": "Q158",
+  "skill": "TypeScript",
+  "topic": "Dynamic import",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "What are dynamic import expressions?",
+  "followup": ""
+ },
+ {
+  "id": "Q159",
+  "skill": "JavaScript Development Tools",
+  "topic": "Packages & versioning",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Explain semantic versioning and ^ vs ~ in package.json.",
+  "followup": ""
+ },
+ {
+  "id": "Q160",
+  "skill": "JavaScript Development Tools",
+  "topic": "Packages",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "dependencies vs devDependencies vs peerDependencies; npm install vs npm ci?",
+  "followup": ""
+ },
+ {
+  "id": "Q161",
+  "skill": "JavaScript Development Tools",
+  "topic": "Packages",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "How would you publish a package to npm and release a new version?",
+  "followup": ""
+ },
+ {
+  "id": "Q162",
+  "skill": "JavaScript Development Tools",
+  "topic": "Chrome DevTools",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "How do you debug a JS bug in Chrome DevTools beyond console.log?",
+  "followup": ""
+ },
+ {
+  "id": "Q163",
+  "skill": "JavaScript Development Tools",
+  "topic": "ESLint / Prettier",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is the difference between ESLint and Prettier and how do you make them work together?",
+  "followup": ""
+ },
+ {
+  "id": "Q164",
+  "skill": "Browser APIs",
+  "topic": "History API",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "How does client-side routing work with the History API?",
+  "followup": ""
+ },
+ {
+  "id": "Q165",
+  "skill": "Browser APIs",
+  "topic": "Web Storage",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Compare cookies, localStorage, sessionStorage and IndexedDB.",
+  "followup": ""
+ },
+ {
+  "id": "Q166",
+  "skill": "Browser APIs",
+  "topic": "Web Storage security",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Is it safe to store a JWT in localStorage?",
+  "followup": ""
+ },
+ {
+  "id": "Q167",
+  "skill": "Browser APIs",
+  "topic": "IndexedDB",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Describe IndexedDB core concepts: database, object store, transaction, index, cursor.",
+  "followup": ""
+ },
+ {
+  "id": "Q168",
+  "skill": "Browser APIs",
+  "topic": "Offline",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "How do you detect offline mode and what replaced Application Cache?",
+  "followup": ""
+ },
+ {
+  "id": "Q169",
+  "skill": "Browser APIs",
+  "topic": "Drag'n'Drop",
+  "type": "Practical",
+  "difficulty": "Core",
+  "question": "Which events and objects are involved in native drag and drop?",
+  "followup": ""
+ },
+ {
+  "id": "Q170",
+  "skill": "Browser APIs",
+  "topic": "Geolocation",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "How do you get the user's position and handle denial?",
+  "followup": ""
+ },
+ {
+  "id": "Q171",
+  "skill": "Browser APIs",
+  "topic": "Server-sent events / Comet",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Compare long polling, SSE and WebSockets.",
+  "followup": ""
+ },
+ {
+  "id": "Q172",
+  "skill": "Browser APIs",
+  "topic": "Video & Audio",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Which media element properties/events would you use to build a custom video player?",
+  "followup": ""
+ },
+ {
+  "id": "Q173",
+  "skill": "JavaScript in Browser",
+  "topic": "window / location / navigator",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is in window.location and how do client vs server navigation differ?",
+  "followup": ""
+ },
+ {
+  "id": "Q174",
+  "skill": "JavaScript in Browser",
+  "topic": "DOM selectors",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "querySelectorAll vs getElementsByClassName — what's the difference?",
+  "followup": ""
+ },
+ {
+  "id": "Q175",
+  "skill": "JavaScript in Browser",
+  "topic": "DOM traversing",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "How do you traverse the DOM vertically and horizontally?",
+  "followup": ""
+ },
+ {
+  "id": "Q176",
+  "skill": "JavaScript in Browser",
+  "topic": "DOM modification",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Insert 1000 list items efficiently. Why is it efficient?",
+  "followup": ""
+ },
+ {
+  "id": "Q177",
+  "skill": "JavaScript in Browser",
+  "topic": "Attributes vs properties",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Difference between attributes and properties? How do data attributes work?",
+  "followup": ""
+ },
+ {
+  "id": "Q178",
+  "skill": "JavaScript in Browser",
+  "topic": "CSS scripting",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "How do you toggle a class and set inline styles from JS? Why prefer classes?",
+  "followup": ""
+ },
+ {
+  "id": "Q179",
+  "skill": "JavaScript in Browser",
+  "topic": "Events propagation",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain capturing, target and bubbling phases; stopPropagation vs preventDefault.",
+  "followup": ""
+ },
+ {
+  "id": "Q180",
+  "skill": "JavaScript in Browser",
+  "topic": "Event delegation",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Implement event delegation for a dynamic list of buttons.",
+  "followup": ""
+ },
+ {
+  "id": "Q181",
+  "skill": "JavaScript in Browser",
+  "topic": "Timers",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "setTimeout vs requestAnimationFrame for animations?",
+  "followup": ""
+ },
+ {
+  "id": "Q182",
+  "skill": "JavaScript in Browser",
+  "topic": "AJAX / fetch",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Make a POST request with fetch, JSON body and error handling. Does fetch reject on 404?",
+  "followup": ""
+ },
+ {
+  "id": "Q183",
+  "skill": "JavaScript in Browser",
+  "topic": "Cross-domain",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What is CORS and how did JSONP work around same-origin policy?",
+  "followup": ""
+ },
+ {
+  "id": "Q184",
+  "skill": "JavaScript in Browser",
+  "topic": "Modules",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Compare CommonJS, AMD, UMD and ES modules.",
+  "followup": ""
+ },
+ {
+  "id": "Q185",
+  "skill": "JavaScript in Browser",
+  "topic": "Cookies",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain cookie attributes: HttpOnly, Secure, SameSite, Domain, Path, Expires.",
+  "followup": ""
+ },
+ {
+  "id": "Q186",
+  "skill": "JavaScript in Browser",
+  "topic": "matches / closest",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain how element.matches() and element.closest() work.",
+  "followup": ""
+ },
+ {
+  "id": "Q187",
+  "skill": "JavaScript in Browser",
+  "topic": "Attributes API",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "How do you get, set, remove and check an attribute on an element?",
+  "followup": ""
+ },
+ {
+  "id": "Q188",
+  "skill": "JavaScript in Browser",
+  "topic": "Event handlers",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Three ways to add a handler to a DOM event?",
+  "followup": ""
+ },
+ {
+  "id": "Q189",
+  "skill": "JavaScript in Browser",
+  "topic": "Capturing",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "How do you add an event handler for the capturing phase?",
+  "followup": ""
+ },
+ {
+  "id": "Q190",
+  "skill": "JavaScript in Browser",
+  "topic": "stopPropagation",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Difference between stopPropagation and stopImmediatePropagation?",
+  "followup": ""
+ },
+ {
+  "id": "Q191",
+  "skill": "JavaScript in Browser",
+  "topic": "Prevent default",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Two ways to prevent the browser's default action?",
+  "followup": ""
+ },
+ {
+  "id": "Q192",
+  "skill": "JavaScript in Browser",
+  "topic": "Event delegation",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain event delegation.",
+  "followup": ""
+ },
+ {
+  "id": "Q193",
+  "skill": "JavaScript in Browser",
+  "topic": "Custom events",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "How do you dispatch a custom event?",
+  "followup": ""
+ },
+ {
+  "id": "Q194",
+  "skill": "JavaScript in Browser",
+  "topic": "Selector methods",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "How do getElementById, getElementsByTagName/ClassName and querySelector/All work?",
+  "followup": ""
+ },
+ {
+  "id": "Q195",
+  "skill": "JavaScript in Browser",
+  "topic": "innerHTML vs outerHTML",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Difference between innerHTML and outerHTML?",
+  "followup": ""
+ },
+ {
+  "id": "Q196",
+  "skill": "JavaScript in Browser",
+  "topic": "DOM traversal",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Write a recursive function that walks the DOM tree (e.g., counts elements or collects text).",
+  "followup": ""
+ },
+ {
+  "id": "Q197",
+  "skill": "JavaScript in Browser",
+  "topic": "Events overview",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Summarize adding events, capturing/bubbling, preventDefault, stopPropagation and stopImmediatePropagation.",
+  "followup": ""
+ },
+ {
+  "id": "Q198",
+  "skill": "JavaScript in Browser",
+  "topic": "BOM",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is the BOM? Cover navigation, history, location, localStorage, sessionStorage and global objects.",
+  "followup": ""
+ },
+ {
+  "id": "Q199",
+  "skill": "JavaScript in Browser",
+  "topic": "Event loop",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain the event loop with examples.",
+  "followup": ""
+ },
+ {
+  "id": "Q200",
+  "skill": "JavaScript in Browser",
+  "topic": "requestAnimationFrame",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What is requestAnimationFrame and when do you use it?",
+  "followup": ""
+ },
+ {
+  "id": "Q201",
+  "skill": "JavaScript in Browser",
+  "topic": "XMLHttpRequest",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Describe the XMLHttpRequest object.",
+  "followup": ""
+ },
+ {
+  "id": "Q202",
+  "skill": "JavaScript in Browser",
+  "topic": "Storage",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Explain cookies, localStorage and sessionStorage.",
+  "followup": ""
+ },
+ {
+  "id": "Q203",
+  "skill": "JavaScript in Browser",
+  "topic": "DOM & CSSOM",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What are the DOM and CSSOM?",
+  "followup": ""
+ },
+ {
+  "id": "Q204",
+  "skill": "JavaScript in Browser",
+  "topic": "Load events",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Difference between DOMContentLoaded and window load?",
+  "followup": ""
+ },
+ {
+  "id": "Q205",
+  "skill": "JavaScript in Browser",
+  "topic": "Critical rendering path",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Describe the critical rendering path and how to optimize it.",
+  "followup": ""
+ },
+ {
+  "id": "Q206",
+  "skill": "JavaScript Top Frameworks",
+  "topic": "UI building",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Why use a framework instead of vanilla JS? What problems does it solve?",
+  "followup": ""
+ },
+ {
+  "id": "Q207",
+  "skill": "JavaScript Top Frameworks",
+  "topic": "Component communication",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Describe component communication patterns in your framework.",
+  "followup": ""
+ },
+ {
+  "id": "Q208",
+  "skill": "JavaScript Top Frameworks",
+  "topic": "State management",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "When do you need a state management library (Redux/NgRx/MobX)?",
+  "followup": ""
+ },
+ {
+  "id": "Q209",
+  "skill": "JavaScript Top Frameworks",
+  "topic": "Routing",
+  "type": "Practical",
+  "difficulty": "Core",
+  "question": "How do you implement protected routes and lazy-loaded routes?",
+  "followup": ""
+ },
+ {
+  "id": "Q210",
+  "skill": "JavaScript Top Frameworks",
+  "topic": "Design systems",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What benefits does a design system/component library bring?",
+  "followup": ""
+ },
+ {
+  "id": "Q211",
+  "skill": "JavaScript Top Frameworks",
+  "topic": "Unit testing",
+  "type": "Practical",
+  "difficulty": "Core",
+  "question": "How do you unit-test a component? What do you test and what do you mock?",
+  "followup": ""
+ },
+ {
+  "id": "Q212",
+  "skill": "ReactJS",
+  "topic": "Rendering",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What triggers a re-render in React? What is reconciliation and why are keys needed?",
+  "followup": ""
+ },
+ {
+  "id": "Q213",
+  "skill": "ReactJS",
+  "topic": "Hooks",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Explain useEffect dependencies and cleanup. Write an effect that subscribes to window resize.",
+  "followup": ""
+ },
+ {
+  "id": "Q214",
+  "skill": "ReactJS",
+  "topic": "React DOM / refs",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "When do you use useRef? Explain forwardRef and callback refs.",
+  "followup": ""
+ },
+ {
+  "id": "Q215",
+  "skill": "ReactJS",
+  "topic": "Forms",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Controlled vs uncontrolled components — build a controlled input.",
+  "followup": ""
+ },
+ {
+  "id": "Q216",
+  "skill": "ReactJS",
+  "topic": "Context",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "When should you use Context and what is its performance pitfall?",
+  "followup": ""
+ },
+ {
+  "id": "Q217",
+  "skill": "ReactJS",
+  "topic": "Performance",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "When do React.memo, useMemo and useCallback help, and when are they useless?",
+  "followup": ""
+ },
+ {
+  "id": "Q218",
+  "skill": "ReactJS",
+  "topic": "Redux",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Describe Redux data flow and the role of useSelector/useDispatch.",
+  "followup": ""
+ },
+ {
+  "id": "Q219",
+  "skill": "ReactJS",
+  "topic": "Redux async",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "How do you handle async logic in Redux? What does middleware do?",
+  "followup": ""
+ },
+ {
+  "id": "Q220",
+  "skill": "ReactJS",
+  "topic": "Presentational vs container",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Explain presentational vs container components.",
+  "followup": ""
+ },
+ {
+  "id": "Q221",
+  "skill": "ReactJS",
+  "topic": "Routing",
+  "type": "Practical",
+  "difficulty": "Core",
+  "question": "Set up react-router with nested routes, a URL param and navigation.",
+  "followup": ""
+ },
+ {
+  "id": "Q222",
+  "skill": "ReactJS",
+  "topic": "JSX",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Explain what JSX is.",
+  "followup": ""
+ },
+ {
+  "id": "Q223",
+  "skill": "ReactJS",
+  "topic": "Data flow",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is unidirectional data flow?",
+  "followup": ""
+ },
+ {
+  "id": "Q224",
+  "skill": "ReactJS",
+  "topic": "Class vs function",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Class components vs functional components?",
+  "followup": ""
+ },
+ {
+  "id": "Q225",
+  "skill": "ReactJS",
+  "topic": "Stateless vs stateful",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Stateless vs stateful components?",
+  "followup": ""
+ },
+ {
+  "id": "Q226",
+  "skill": "ReactJS",
+  "topic": "Props vs state",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Props vs state?",
+  "followup": ""
+ },
+ {
+  "id": "Q227",
+  "skill": "ReactJS",
+  "topic": "setState",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "How does setState work?",
+  "followup": ""
+ },
+ {
+  "id": "Q228",
+  "skill": "ReactJS",
+  "topic": "Lifecycle",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "List React lifecycle methods and their hook equivalents.",
+  "followup": ""
+ },
+ {
+  "id": "Q229",
+  "skill": "ReactJS",
+  "topic": "getDerivedStateFromProps",
+  "type": "Theory",
+  "difficulty": "Stretch",
+  "question": "Why do we need getDerivedStateFromProps and why is it static?",
+  "followup": ""
+ },
+ {
+  "id": "Q230",
+  "skill": "ReactJS",
+  "topic": "Lifecycle gaps in hooks",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Which lifecycle methods have no hook equivalent?",
+  "followup": ""
+ },
+ {
+  "id": "Q231",
+  "skill": "ReactJS",
+  "topic": "Deprecated lifecycles",
+  "type": "Theory",
+  "difficulty": "Stretch",
+  "question": "Why were componentWillMount/WillReceiveProps/WillUpdate deprecated?",
+  "followup": ""
+ },
+ {
+  "id": "Q232",
+  "skill": "ReactJS",
+  "topic": "Virtual DOM",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Explain the virtual DOM — pros and cons.",
+  "followup": ""
+ },
+ {
+  "id": "Q233",
+  "skill": "ReactJS",
+  "topic": "Reconciliation",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain the re-render mechanism and diffing algorithm.",
+  "followup": ""
+ },
+ {
+  "id": "Q234",
+  "skill": "ReactJS",
+  "topic": "Events",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "How do you handle events in React?",
+  "followup": ""
+ },
+ {
+  "id": "Q235",
+  "skill": "ReactJS",
+  "topic": "Keys",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Lists and keys — what happens if two elements have the same key?",
+  "followup": ""
+ },
+ {
+  "id": "Q236",
+  "skill": "ReactJS",
+  "topic": "Presentational vs container",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Presentational vs container components?",
+  "followup": ""
+ },
+ {
+  "id": "Q237",
+  "skill": "ReactJS",
+  "topic": "Context",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What is Context in React?",
+  "followup": ""
+ },
+ {
+  "id": "Q238",
+  "skill": "ReactJS",
+  "topic": "Refs",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What are refs and how do they work?",
+  "followup": ""
+ },
+ {
+  "id": "Q239",
+  "skill": "ReactJS",
+  "topic": "Error boundaries",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Describe error boundaries.",
+  "followup": ""
+ },
+ {
+  "id": "Q240",
+  "skill": "ReactJS",
+  "topic": "HOC",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "What is a higher-order component? Example.",
+  "followup": ""
+ },
+ {
+  "id": "Q241",
+  "skill": "ReactJS",
+  "topic": "Hooks",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What are React hooks and their rules?",
+  "followup": ""
+ },
+ {
+  "id": "Q242",
+  "skill": "ReactJS",
+  "topic": "Performance",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "How do you optimize React application performance?",
+  "followup": ""
+ },
+ {
+  "id": "Q243",
+  "skill": "ReactJS",
+  "topic": "Portals",
+  "type": "Theory",
+  "difficulty": "Stretch",
+  "question": "How do portals work in React?",
+  "followup": ""
+ },
+ {
+  "id": "Q244",
+  "skill": "ReactJS",
+  "topic": "State management",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "State management with Redux or MobX — compare.",
+  "followup": ""
+ },
+ {
+  "id": "Q245",
+  "skill": "ReactJS",
+  "topic": "Testing",
+  "type": "Practical",
+  "difficulty": "Core",
+  "question": "Unit testing in React — shallow render vs full render?",
+  "followup": ""
+ },
+ {
+  "id": "Q246",
+  "skill": "Angular",
+  "topic": "Components & modules",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "How does view encapsulation work? What are standalone components vs NgModules?",
+  "followup": ""
+ },
+ {
+  "id": "Q247",
+  "skill": "Angular",
+  "topic": "Component interaction",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Pass data parent→child and child→parent; implement two-way binding on a custom component.",
+  "followup": ""
+ },
+ {
+  "id": "Q248",
+  "skill": "Angular",
+  "topic": "Lifecycle hooks",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "constructor vs ngOnInit; order of lifecycle hooks?",
+  "followup": ""
+ },
+ {
+  "id": "Q249",
+  "skill": "Angular",
+  "topic": "Directives",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Difference between ng-container, ng-template and ng-content? Why trackBy?",
+  "followup": ""
+ },
+ {
+  "id": "Q250",
+  "skill": "Angular",
+  "topic": "Pipes",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Pure vs impure pipes; write a custom pipe.",
+  "followup": ""
+ },
+ {
+  "id": "Q251",
+  "skill": "Angular",
+  "topic": "RxJS",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Hot vs cold observables; switchMap vs mergeMap vs concatMap vs exhaustMap.",
+  "followup": "How do you avoid subscription leaks?"
+ },
+ {
+  "id": "Q252",
+  "skill": "Angular",
+  "topic": "Dependency Injection",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain providedIn: 'root', injector hierarchy and how to inject a non-class value.",
+  "followup": ""
+ },
+ {
+  "id": "Q253",
+  "skill": "Angular",
+  "topic": "Change detection",
+  "type": "Theory",
+  "difficulty": "Stretch",
+  "question": "How does change detection work? OnPush, markForCheck vs detectChanges, Zone.js/signals.",
+  "followup": ""
+ },
+ {
+  "id": "Q254",
+  "skill": "Angular",
+  "topic": "Forms",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Build a reactive form with nested group, FormArray and a cross-field validator.",
+  "followup": ""
+ },
+ {
+  "id": "Q255",
+  "skill": "Angular",
+  "topic": "Http",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Write a minimal auth interceptor. Why is the request cloned?",
+  "followup": ""
+ },
+ {
+  "id": "Q256",
+  "skill": "Angular",
+  "topic": "Routing",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain guards, resolvers, pathMatch and lazy loading.",
+  "followup": ""
+ },
+ {
+  "id": "Q257",
+  "skill": "Angular",
+  "topic": "Testing",
+  "type": "Practical",
+  "difficulty": "Core",
+  "question": "How do you test a component that updates its template asynchronously?",
+  "followup": ""
+ },
+ {
+  "id": "Q258",
+  "skill": "Angular",
+  "topic": "NgRx",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Describe NgRx store flow: actions, reducers, selectors, effects.",
+  "followup": ""
+ },
+ {
+  "id": "Q259",
+  "skill": "Angular",
+  "topic": "Component interaction",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "Component interaction with @Input and @Output.",
+  "followup": ""
+ },
+ {
+  "id": "Q260",
+  "skill": "Angular",
+  "topic": "ViewChild",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Component interaction with @ViewChild and @ViewChildren.",
+  "followup": ""
+ },
+ {
+  "id": "Q261",
+  "skill": "Angular",
+  "topic": "DOM manipulation",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "DOM manipulation with ElementRef, TemplateRef and ViewContainerRef.",
+  "followup": ""
+ },
+ {
+  "id": "Q262",
+  "skill": "Angular",
+  "topic": "Templates",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain ng-template, ng-content, ng-container and *ngTemplateOutlet.",
+  "followup": ""
+ },
+ {
+  "id": "Q263",
+  "skill": "Angular",
+  "topic": "EventEmitter",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "Create a custom event with EventEmitter.",
+  "followup": ""
+ },
+ {
+  "id": "Q264",
+  "skill": "Angular",
+  "topic": "Dynamic components",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "How do you load components dynamically?",
+  "followup": ""
+ },
+ {
+  "id": "Q265",
+  "skill": "Angular",
+  "topic": "Change detection",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "How does change detection work and how does the strategy influence it?",
+  "followup": ""
+ },
+ {
+  "id": "Q266",
+  "skill": "Angular",
+  "topic": "Component basics",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is a component? Lifecycle methods and component metadata?",
+  "followup": ""
+ },
+ {
+  "id": "Q267",
+  "skill": "Angular",
+  "topic": "Data binding",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Interpolation, template expressions, one-way and two-way binding.",
+  "followup": ""
+ },
+ {
+  "id": "Q268",
+  "skill": "Angular",
+  "topic": "Bindings",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Attribute, class and style bindings.",
+  "followup": ""
+ },
+ {
+  "id": "Q269",
+  "skill": "Angular",
+  "topic": "Event binding",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "DOM event binding and the $event object.",
+  "followup": ""
+ },
+ {
+  "id": "Q270",
+  "skill": "Angular",
+  "topic": "Component styles",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain :host, :host(), :host-context() and ::ng-deep (/deep/, >>>).",
+  "followup": ""
+ },
+ {
+  "id": "Q271",
+  "skill": "Angular",
+  "topic": "View encapsulation",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain view encapsulation modes.",
+  "followup": ""
+ },
+ {
+  "id": "Q272",
+  "skill": "Angular",
+  "topic": "Animations",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "How do animations work in Angular?",
+  "followup": ""
+ },
+ {
+  "id": "Q273",
+  "skill": "Angular",
+  "topic": "Standalone",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What are standalone components?",
+  "followup": ""
+ },
+ {
+  "id": "Q274",
+  "skill": "Angular",
+  "topic": "Directives",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is a directive? Structural vs attribute directives.",
+  "followup": ""
+ },
+ {
+  "id": "Q275",
+  "skill": "Angular",
+  "topic": "Structural syntax",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What does the * mean in *ngIf?",
+  "followup": ""
+ },
+ {
+  "id": "Q276",
+  "skill": "Angular",
+  "topic": "Custom directive",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Write a custom attribute directive.",
+  "followup": ""
+ },
+ {
+  "id": "Q277",
+  "skill": "Angular",
+  "topic": "Pipes",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is a pipe? Pure vs impure pipes.",
+  "followup": ""
+ },
+ {
+  "id": "Q278",
+  "skill": "Angular",
+  "topic": "Async pipe",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What does the async pipe do?",
+  "followup": ""
+ },
+ {
+  "id": "Q279",
+  "skill": "Angular",
+  "topic": "Custom pipe",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "Write a custom pipe.",
+  "followup": ""
+ },
+ {
+  "id": "Q280",
+  "skill": "Angular",
+  "topic": "DI providers",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Where can you provide services in Angular?",
+  "followup": ""
+ },
+ {
+  "id": "Q281",
+  "skill": "Angular",
+  "topic": "Dependency injection",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain dependency injection in Angular.",
+  "followup": ""
+ },
+ {
+  "id": "Q282",
+  "skill": "Angular",
+  "topic": "@Injectable",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What does @Injectable do and what is providedIn?",
+  "followup": ""
+ },
+ {
+  "id": "Q283",
+  "skill": "Angular",
+  "topic": "Resolution modifiers",
+  "type": "Theory",
+  "difficulty": "Stretch",
+  "question": "What do @Self, @Optional, @Host (and @SkipSelf) do?",
+  "followup": ""
+ },
+ {
+  "id": "Q284",
+  "skill": "Angular",
+  "topic": "Modules",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "How many modules can an Angular app have? What are NgModules and how are they used?",
+  "followup": ""
+ },
+ {
+  "id": "Q285",
+  "skill": "Angular",
+  "topic": "Built-in modules",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What do BrowserModule, CommonModule, FormsModule, RouterModule and HttpClientModule provide?",
+  "followup": ""
+ },
+ {
+  "id": "Q286",
+  "skill": "Angular",
+  "topic": "Guards count",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "How many guards can you apply to a route?",
+  "followup": ""
+ },
+ {
+  "id": "Q287",
+  "skill": "Angular",
+  "topic": "Router vs ActivatedRoute",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Router vs ActivatedRoute — usage examples.",
+  "followup": ""
+ },
+ {
+  "id": "Q288",
+  "skill": "Angular",
+  "topic": "Named outlets",
+  "type": "Theory",
+  "difficulty": "Stretch",
+  "question": "When would you need 2+ router-outlets in one template? Will it work?",
+  "followup": ""
+ },
+ {
+  "id": "Q289",
+  "skill": "Angular",
+  "topic": "Lazy loading",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain lazy loading in Angular.",
+  "followup": ""
+ },
+ {
+  "id": "Q290",
+  "skill": "Angular",
+  "topic": "Guards",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Which guard types do you know and how do they differ?",
+  "followup": ""
+ },
+ {
+  "id": "Q291",
+  "skill": "Angular",
+  "topic": "Router events",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What are router events and how do you use them?",
+  "followup": ""
+ },
+ {
+  "id": "Q292",
+  "skill": "Angular",
+  "topic": "Forms",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Template-driven vs reactive forms?",
+  "followup": ""
+ },
+ {
+  "id": "Q293",
+  "skill": "Angular",
+  "topic": "FormBuilder",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Benefits of using FormBuilder?",
+  "followup": ""
+ },
+ {
+  "id": "Q294",
+  "skill": "Angular",
+  "topic": "Validation",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "Built-in and custom validation in forms.",
+  "followup": ""
+ },
+ {
+  "id": "Q295",
+  "skill": "Angular",
+  "topic": "HttpClient",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "HttpClient and HttpInterceptor — how do they work?",
+  "followup": ""
+ },
+ {
+  "id": "Q296",
+  "skill": "Angular",
+  "topic": "HttpClient vs fetch",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Why use HttpClient instead of fetch?",
+  "followup": ""
+ },
+ {
+  "id": "Q297",
+  "skill": "Angular",
+  "topic": "RxJS",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Reactive programming: Observables and the RxJS library.",
+  "followup": ""
+ },
+ {
+  "id": "Q298",
+  "skill": "Angular",
+  "topic": "Higher-order mapping",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain higher-order observable mapping: concatMap, mergeMap, switchMap, exhaustMap.",
+  "followup": ""
+ },
+ {
+  "id": "Q299",
+  "skill": "Angular",
+  "topic": "Subjects",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What is a Subject? Types of Subjects?",
+  "followup": ""
+ },
+ {
+  "id": "Q300",
+  "skill": "Angular",
+  "topic": "JIT vs AOT",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "JIT vs AOT compilation — how it works, pros and cons.",
+  "followup": ""
+ },
+ {
+  "id": "Q301",
+  "skill": "Angular",
+  "topic": "Performance",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Ways to improve Angular app performance.",
+  "followup": ""
+ },
+ {
+  "id": "Q302",
+  "skill": "Angular",
+  "topic": "NgRx",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain the Redux pattern and NgRx.",
+  "followup": ""
+ },
+ {
+  "id": "Q303",
+  "skill": "CSS Preprocessors",
+  "topic": "Goals & benefits",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What do preprocessors like Sass/LESS give you, and what are the downsides?",
+  "followup": ""
+ },
+ {
+  "id": "Q304",
+  "skill": "CSS Preprocessors",
+  "topic": "Features",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Difference between a mixin and @extend in Sass?",
+  "followup": ""
+ },
+ {
+  "id": "Q305",
+  "skill": "CSS Preprocessors",
+  "topic": "Comparison",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Stylus vs LESS vs Sass?",
+  "followup": ""
+ },
+ {
+  "id": "Q306",
+  "skill": "CSS Preprocessors",
+  "topic": "Benefits",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Benefits of using a preprocessor?",
+  "followup": ""
+ },
+ {
+  "id": "Q307",
+  "skill": "CSS Preprocessors",
+  "topic": "Cons",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Cons of using a preprocessor?",
+  "followup": ""
+ },
+ {
+  "id": "Q308",
+  "skill": "CSS Preprocessors",
+  "topic": "Sass/LESS features",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Choose Sass or LESS and list main features.",
+  "followup": ""
+ },
+ {
+  "id": "Q309",
+  "skill": "CSS Preprocessors",
+  "topic": "When not to use",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Red flags — when should you use plain CSS instead of a preprocessor?",
+  "followup": ""
+ },
+ {
+  "id": "Q310",
+  "skill": "CSS Methodologies",
+  "topic": "BEM",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "Write BEM class names for a card with a title, a button and a 'featured' variant.",
+  "followup": ""
+ },
+ {
+  "id": "Q311",
+  "skill": "CSS Methodologies",
+  "topic": "Methodologies overview",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What problems do CSS methodologies (BEM, OOCSS, SMACSS, ITCSS, Atomic) solve?",
+  "followup": ""
+ },
+ {
+  "id": "Q312",
+  "skill": "CSS Methodologies",
+  "topic": "BEM",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Main rules of BEM methodology.",
+  "followup": ""
+ },
+ {
+  "id": "Q313",
+  "skill": "CSS Methodologies",
+  "topic": "BEM",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Block vs Element vs Modifier — explain with an example.",
+  "followup": ""
+ },
+ {
+  "id": "Q314",
+  "skill": "CSS Methodologies",
+  "topic": "Why methodologies",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Why do we need CSS methodologies?",
+  "followup": ""
+ },
+ {
+  "id": "Q315",
+  "skill": "CSS Methodologies",
+  "topic": "OOCSS / Atomic / BEM",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Compare OOCSS, Atomic CSS and BEM.",
+  "followup": ""
+ },
+ {
+  "id": "Q316",
+  "skill": "CSS Frameworks",
+  "topic": "Benefits & goals",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Pros and cons of CSS frameworks like Bootstrap or Tailwind?",
+  "followup": ""
+ },
+ {
+  "id": "Q317",
+  "skill": "Software Engineering Knowledge & Experience",
+  "topic": "Algorithms & DS",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is Big O notation? Give complexity of array access, search, and sorting.",
+  "followup": ""
+ },
+ {
+  "id": "Q318",
+  "skill": "Software Engineering Knowledge & Experience",
+  "topic": "Algorithms & DS",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "Check if a string is a palindrome / find duplicates in an array. State the complexity.",
+  "followup": ""
+ },
+ {
+  "id": "Q319",
+  "skill": "Software Engineering Knowledge & Experience",
+  "topic": "Data structures",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Stack vs queue vs hash table — give a front-end use case for each.",
+  "followup": ""
+ },
+ {
+  "id": "Q320",
+  "skill": "Software Engineering Knowledge & Experience",
+  "topic": "Networks",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What happens when you type a URL in the browser and press Enter?",
+  "followup": ""
+ },
+ {
+  "id": "Q321",
+  "skill": "Software Engineering Knowledge & Experience",
+  "topic": "Cryptography",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Hashing vs encryption; symmetric vs asymmetric?",
+  "followup": ""
+ },
+ {
+  "id": "Q322",
+  "skill": "Software Engineering Knowledge & Experience",
+  "topic": "Databases",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "SQL vs NoSQL; write a query to get users older than 18 sorted by name.",
+  "followup": ""
+ },
+ {
+  "id": "Q323",
+  "skill": "Software Engineering Knowledge & Experience",
+  "topic": "Containerization",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Difference between virtual machines and containers? What is Docker?",
+  "followup": ""
+ },
+ {
+  "id": "Q324",
+  "skill": "Software Engineering Knowledge & Experience",
+  "topic": "Deployment strategies",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Explain blue-green and canary deployments.",
+  "followup": ""
+ },
+ {
+  "id": "Q325",
+  "skill": "Software Engineering Knowledge & Experience",
+  "topic": "Licenses",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Why do software licenses matter (MIT vs GPL) for commercial projects?",
+  "followup": ""
+ },
+ {
+  "id": "Q326",
+  "skill": "Software Engineering Knowledge & Experience",
+  "topic": "Troubleshooting",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "Walk me through how you debug a bug reported as 'the page is blank'.",
+  "followup": ""
+ },
+ {
+  "id": "Q327",
+  "skill": "JavaScript Desktop Platform",
+  "topic": "Event phases",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Explain capturing vs bubbling and how to listen in the capture phase.",
+  "followup": ""
+ },
+ {
+  "id": "Q328",
+  "skill": "JavaScript Desktop Platform",
+  "topic": "Custom events",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "Create, dispatch and listen to a custom event with data.",
+  "followup": ""
+ },
+ {
+  "id": "Q329",
+  "skill": "JavaScript Desktop Platform",
+  "topic": "Event listeners",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "How do you remove a listener and why might removal fail? What do once and passive options do?",
+  "followup": ""
+ },
+ {
+  "id": "Q330",
+  "skill": "Software Design",
+  "topic": "Design principles",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Explain KISS, DRY and YAGNI with examples.",
+  "followup": ""
+ },
+ {
+  "id": "Q331",
+  "skill": "Software Design",
+  "topic": "Architectural patterns",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Describe MVC, layered and client-server architecture.",
+  "followup": ""
+ },
+ {
+  "id": "Q332",
+  "skill": "Software Design",
+  "topic": "Design patterns",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "Implement a Singleton and a simple Factory in JS. Where is Decorator used in front-end?",
+  "followup": ""
+ },
+ {
+  "id": "Q333",
+  "skill": "Software Design",
+  "topic": "Programming paradigms",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Compare OOP, functional and reactive programming.",
+  "followup": ""
+ },
+ {
+  "id": "Q334",
+  "skill": "Software Design",
+  "topic": "Cross-cutting concerns",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What are cross-cutting concerns? How do you handle errors and logging in a front-end app?",
+  "followup": ""
+ },
+ {
+  "id": "Q335",
+  "skill": "Software Design",
+  "topic": "Technical documentation",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "How do you approach reading unfamiliar technical documentation or an API spec?",
+  "followup": ""
+ },
+ {
+  "id": "Q336",
+  "skill": "Web Performance Analysis and Optimization",
+  "topic": "Page load",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What are Core Web Vitals and what does each measure?",
+  "followup": ""
+ },
+ {
+  "id": "Q337",
+  "skill": "Web Performance Analysis and Optimization",
+  "topic": "Optimization techniques",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "List techniques to make a page load faster.",
+  "followup": ""
+ },
+ {
+  "id": "Q338",
+  "skill": "Web Performance Analysis and Optimization",
+  "topic": "Repaint/Reflow",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is the difference between reflow and repaint? What causes layout thrashing?",
+  "followup": ""
+ },
+ {
+  "id": "Q339",
+  "skill": "Web Performance Analysis and Optimization",
+  "topic": "Network performance",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "How do you analyse a slow page in DevTools?",
+  "followup": ""
+ },
+ {
+  "id": "Q340",
+  "skill": "Web Performance Analysis and Optimization",
+  "topic": "Framework optimization",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Which framework-level optimizations do you know for your stack?",
+  "followup": ""
+ },
+ {
+  "id": "Q341",
+  "skill": "Web Communication Protocols",
+  "topic": "HTTP",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Name HTTP methods and status code classes with examples.",
+  "followup": ""
+ },
+ {
+  "id": "Q342",
+  "skill": "Web Communication Protocols",
+  "topic": "HTTPS",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "How does HTTPS differ from HTTP?",
+  "followup": ""
+ },
+ {
+  "id": "Q343",
+  "skill": "Web Communication Protocols",
+  "topic": "OSI model",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Which OSI layers do HTTP, TCP and IP belong to?",
+  "followup": ""
+ },
+ {
+  "id": "Q344",
+  "skill": "Web Communication Protocols",
+  "topic": "WebSockets",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "When would you use WebSockets over HTTP requests?",
+  "followup": ""
+ },
+ {
+  "id": "Q345",
+  "skill": "Web Communication Protocols",
+  "topic": "REST",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What makes an API RESTful? Idempotency of methods?",
+  "followup": ""
+ },
+ {
+  "id": "Q346",
+  "skill": "Web Communication Protocols",
+  "topic": "OSI model",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is the OSI model and why is it important in networking?",
+  "followup": ""
+ },
+ {
+  "id": "Q347",
+  "skill": "Web Communication Protocols",
+  "topic": "HTTP",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What role does HTTP play in the web?",
+  "followup": ""
+ },
+ {
+  "id": "Q348",
+  "skill": "Web Communication Protocols",
+  "topic": "HTTPS",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "How does HTTPS enhance HTTP?",
+  "followup": ""
+ },
+ {
+  "id": "Q349",
+  "skill": "Web Communication Protocols",
+  "topic": "REST",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is REST and its principles?",
+  "followup": ""
+ },
+ {
+  "id": "Q350",
+  "skill": "Web Communication Protocols",
+  "topic": "RESTful API",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is a RESTful API?",
+  "followup": ""
+ },
+ {
+  "id": "Q351",
+  "skill": "Web Communication Protocols",
+  "topic": "TLS",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Why use TLS/SSL together with HTTP?",
+  "followup": ""
+ },
+ {
+  "id": "Q352",
+  "skill": "Web Communication Protocols",
+  "topic": "TCP vs UDP",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Primary difference between TCP and UDP?",
+  "followup": ""
+ },
+ {
+  "id": "Q353",
+  "skill": "Web Communication Protocols",
+  "topic": "TCP handshake",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What is the significance of the TCP three-way handshake?",
+  "followup": ""
+ },
+ {
+  "id": "Q354",
+  "skill": "Web Communication Protocols",
+  "topic": "WebSockets",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Benefits and drawbacks of WebSockets?",
+  "followup": ""
+ },
+ {
+  "id": "Q355",
+  "skill": "Web Communication Protocols",
+  "topic": "UDP use cases",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "When is UDP better than TCP?",
+  "followup": ""
+ },
+ {
+  "id": "Q356",
+  "skill": "Software Engineering Practices",
+  "topic": "Code quality",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What do you look for in a code review, as author and reviewer?",
+  "followup": ""
+ },
+ {
+  "id": "Q357",
+  "skill": "Software Engineering Practices",
+  "topic": "Static analysis",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is static vs dynamic code analysis? Give tools.",
+  "followup": ""
+ },
+ {
+  "id": "Q358",
+  "skill": "Software Engineering Practices",
+  "topic": "CI/CD",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What are the principles and objectives of CI/CD?",
+  "followup": ""
+ },
+ {
+  "id": "Q359",
+  "skill": "Software Engineering Practices",
+  "topic": "VCS",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "Merge vs rebase; how do you resolve a merge conflict?",
+  "followup": ""
+ },
+ {
+  "id": "Q360",
+  "skill": "Software Engineering Practices",
+  "topic": "Branching strategy",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Describe a branching strategy you know (GitFlow, trunk-based, GitHub flow).",
+  "followup": ""
+ },
+ {
+  "id": "Q361",
+  "skill": "Software Engineering Practices",
+  "topic": "Testing pyramid",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Explain the testing pyramid and pros/cons of each level.",
+  "followup": ""
+ },
+ {
+  "id": "Q362",
+  "skill": "Software Engineering Practices",
+  "topic": "Non-functional requirements",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "How are performance requirements measured?",
+  "followup": ""
+ },
+ {
+  "id": "Q363",
+  "skill": "GenAI Pair Programming",
+  "topic": "Setup & basics",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "Which AI code assistant have you set up, and how do you accept, reject or partially accept suggestions?",
+  "followup": ""
+ },
+ {
+  "id": "Q364",
+  "skill": "GenAI Pair Programming",
+  "topic": "Usage",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "Show how you'd use an AI assistant to explain unfamiliar code and to fix a bug.",
+  "followup": ""
+ },
+ {
+  "id": "Q365",
+  "skill": "GenAI Pair Programming",
+  "topic": "Task decomposition",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "How can an AI tool help decompose a task, and how do you validate its plan?",
+  "followup": ""
+ },
+ {
+  "id": "Q366",
+  "skill": "GenAI Pair Programming",
+  "topic": "Commit messages",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "Generate a commit message with AI — what makes it good?",
+  "followup": ""
+ },
+ {
+  "id": "Q367",
+  "skill": "GenAI Pair Programming",
+  "topic": "Risks",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What are the risks of AI-generated code?",
+  "followup": ""
+ },
+ {
+  "id": "Q368",
+  "skill": "Prompt Engineering for Dev Productivity",
+  "topic": "LLM basics",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is an LLM and what are its limitations?",
+  "followup": ""
+ },
+ {
+  "id": "Q369",
+  "skill": "Prompt Engineering for Dev Productivity",
+  "topic": "Prompting",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "What makes a good prompt for generating code?",
+  "followup": "Improve this prompt: 'write a function for dates'."
+ },
+ {
+  "id": "Q370",
+  "skill": "Prompt Engineering for Dev Productivity",
+  "topic": "Automation",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "Which repetitive dev tasks can LLMs automate?",
+  "followup": ""
+ },
+ {
+  "id": "Q371",
+  "skill": "Prompt Engineering for Dev Productivity",
+  "topic": "Review",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "How do you review and refine LLM-generated code before using it?",
+  "followup": ""
+ },
+ {
+  "id": "Q372",
+  "skill": "Prompt Engineering for Dev Productivity",
+  "topic": "Debugging",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "How would you use an LLM to investigate an error from logs?",
+  "followup": ""
+ },
+ {
+  "id": "Q373",
+  "skill": "Software Engineering Processes",
+  "topic": "SDLC",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Name SDLC stages and roles in a typical team.",
+  "followup": ""
+ },
+ {
+  "id": "Q374",
+  "skill": "Software Engineering Processes",
+  "topic": "Methodologies",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Agile vs Waterfall; describe Scrum ceremonies.",
+  "followup": ""
+ },
+ {
+  "id": "Q375",
+  "skill": "Software Engineering Processes",
+  "topic": "Secure SDLC",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is the purpose of Secure SDLC?",
+  "followup": ""
+ },
+ {
+  "id": "Q376",
+  "skill": "Software Engineering Processes",
+  "topic": "Requirements",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "What are acceptance criteria? Functional vs non-functional requirements?",
+  "followup": ""
+ },
+ {
+  "id": "Q377",
+  "skill": "Software Engineering Processes",
+  "topic": "Estimation",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "How do you estimate a task you've never done before?",
+  "followup": ""
+ },
+ {
+  "id": "Q378",
+  "skill": "Software Engineering Processes",
+  "topic": "Issue tracking",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "How do you work with tickets in Jira through their lifecycle?",
+  "followup": ""
+ },
+ {
+  "id": "Q379",
+  "skill": "Node.js",
+  "topic": "Basics",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is Node.js and how does it differ from JS in the browser?",
+  "followup": ""
+ },
+ {
+  "id": "Q380",
+  "skill": "Node.js",
+  "topic": "Event loop",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Why is Node.js good for I/O-heavy apps and bad for CPU-heavy work?",
+  "followup": ""
+ },
+ {
+  "id": "Q381",
+  "skill": "Node.js",
+  "topic": "npm / modules",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "Write a simple CLI script or HTTP server in Node.",
+  "followup": ""
+ },
+ {
+  "id": "Q382",
+  "skill": "Node.js",
+  "topic": "REST server",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is a REST server?",
+  "followup": ""
+ },
+ {
+  "id": "Q383",
+  "skill": "Node.js",
+  "topic": "Architecture",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Explain three-layer architecture.",
+  "followup": ""
+ },
+ {
+  "id": "Q384",
+  "skill": "Node.js",
+  "topic": "Tokens",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What is a token and how is it used?",
+  "followup": ""
+ },
+ {
+  "id": "Q385",
+  "skill": "Node.js",
+  "topic": "Event loop / libuv",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Describe all Node.js event loop phases. What is libuv?",
+  "followup": ""
+ },
+ {
+  "id": "Q386",
+  "skill": "Node.js",
+  "topic": "HTTP status codes",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Name the HTTP status code groups.",
+  "followup": ""
+ },
+ {
+  "id": "Q387",
+  "skill": "Node.js",
+  "topic": "HTTP messages",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What are HTTP requests and responses made of?",
+  "followup": ""
+ },
+ {
+  "id": "Q388",
+  "skill": "Node.js",
+  "topic": "HTTP methods",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Explain HTTP methods (GET, POST, ...).",
+  "followup": ""
+ },
+ {
+  "id": "Q389",
+  "skill": "Node.js",
+  "topic": "CORS",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What is CORS (server side)?",
+  "followup": ""
+ },
+ {
+  "id": "Q390",
+  "skill": "Node.js",
+  "topic": "Node basics",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is Node.js?",
+  "followup": ""
+ },
+ {
+  "id": "Q391",
+  "skill": "Node.js",
+  "topic": "fs",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "Work with the fs module.",
+  "followup": ""
+ },
+ {
+  "id": "Q392",
+  "skill": "Node.js",
+  "topic": "Streams",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What are streams and pipe?",
+  "followup": ""
+ },
+ {
+  "id": "Q393",
+  "skill": "Node.js",
+  "topic": "Events",
+  "type": "Coding",
+  "difficulty": "Core",
+  "question": "How do events work in Node (EventEmitter)?",
+  "followup": ""
+ },
+ {
+  "id": "Q394",
+  "skill": "Node.js",
+  "topic": "process",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What does the global process object provide?",
+  "followup": ""
+ },
+ {
+  "id": "Q395",
+  "skill": "Node.js",
+  "topic": "Express routes",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "Define GET/POST/PUT/DELETE routes in Express.",
+  "followup": ""
+ },
+ {
+  "id": "Q396",
+  "skill": "Node.js",
+  "topic": "Middleware",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What is Express middleware?",
+  "followup": ""
+ },
+ {
+  "id": "Q397",
+  "skill": "Node.js",
+  "topic": "Static files",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "How do you serve static files in Express?",
+  "followup": ""
+ },
+ {
+  "id": "Q398",
+  "skill": "Node.js",
+  "topic": "Router",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "How do you use express.Router?",
+  "followup": ""
+ },
+ {
+  "id": "Q399",
+  "skill": "Node.js",
+  "topic": "Authentication",
+  "type": "Practical",
+  "difficulty": "Core",
+  "question": "Implement and describe authentication in a Node app.",
+  "followup": ""
+ },
+ {
+  "id": "Q400",
+  "skill": "Node.js",
+  "topic": "SQL vs NoSQL",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "SQL vs NoSQL databases?",
+  "followup": ""
+ },
+ {
+  "id": "Q401",
+  "skill": "Node.js",
+  "topic": "Working with DBs",
+  "type": "Practical",
+  "difficulty": "Basic",
+  "question": "How do you work with SQL and NoSQL databases from Node?",
+  "followup": ""
+ },
+ {
+  "id": "Q402",
+  "skill": "Node.js",
+  "topic": "ORM",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is an ORM? Examples for Node.js.",
+  "followup": ""
+ },
+ {
+  "id": "Q403",
+  "skill": "Node.js",
+  "topic": "SQL query",
+  "type": "Coding",
+  "difficulty": "Basic",
+  "question": "Write an example SQL query with a JOIN.",
+  "followup": ""
+ },
+ {
+  "id": "Q404",
+  "skill": "Node.js",
+  "topic": "Indexing",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Database indexing — pros and cons.",
+  "followup": ""
+ },
+ {
+  "id": "Q405",
+  "skill": "Node.js",
+  "topic": "DB conflicts",
+  "type": "Theory",
+  "difficulty": "Stretch",
+  "question": "What are database collisions/conflicts and how do you fix them?",
+  "followup": ""
+ },
+ {
+  "id": "Q406",
+  "skill": "Node.js",
+  "topic": "TypeORM (optional)",
+  "type": "Theory",
+  "difficulty": "Stretch",
+  "question": "What is TypeORM and how do entities/repositories work?",
+  "followup": ""
+ },
+ {
+  "id": "Q407",
+  "skill": "Node.js",
+  "topic": "Swagger (optional)",
+  "type": "Theory",
+  "difficulty": "Stretch",
+  "question": "What is Swagger/OpenAPI used for?",
+  "followup": ""
+ },
+ {
+  "id": "Q408",
+  "skill": "Node.js",
+  "topic": "Modules (optional)",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "CommonJS vs ES6 modules in Node.",
+  "followup": ""
+ },
+ {
+  "id": "Q409",
+  "skill": "Web Application Rendering Strategies",
+  "topic": "CSR vs SSR vs SSG",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Compare CSR, SSR and SSG — pros, cons, use cases.",
+  "followup": ""
+ },
+ {
+  "id": "Q410",
+  "skill": "Web Application Rendering Strategies",
+  "topic": "ISR / hybrid",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is incremental static regeneration and hydration?",
+  "followup": ""
+ },
+ {
+  "id": "Q411",
+  "skill": "Web Application Rendering Strategies",
+  "topic": "Caching & CDN",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "How do CDNs and caching relate to rendering strategy choice?",
+  "followup": ""
+ },
+ {
+  "id": "Q412",
+  "skill": "Common security knowledge",
+  "topic": "OWASP Top 10",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "What is the OWASP Top 10 and why should JS developers know it?",
+  "followup": ""
+ },
+ {
+  "id": "Q413",
+  "skill": "Common security knowledge",
+  "topic": "OWASP & inputs",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "How does the OWASP Top 10 influence development practices, especially handling data inputs?",
+  "followup": ""
+ },
+ {
+  "id": "Q414",
+  "skill": "Common security knowledge",
+  "topic": "AuthN vs AuthZ",
+  "type": "Theory",
+  "difficulty": "Basic",
+  "question": "Authentication vs authorization — how are they handled in web apps?",
+  "followup": ""
+ },
+ {
+  "id": "Q415",
+  "skill": "Common security knowledge",
+  "topic": "JWT",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What is JWT and how is it used in authentication?",
+  "followup": ""
+ },
+ {
+  "id": "Q416",
+  "skill": "Common security knowledge",
+  "topic": "OAuth 2.0",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Describe a scenario for OAuth 2.0 in a JS app. Benefits?",
+  "followup": ""
+ },
+ {
+  "id": "Q417",
+  "skill": "Common security knowledge",
+  "topic": "CORS",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What is CORS and why is it important? How do you handle a CORS issue? Which headers are involved?",
+  "followup": ""
+ },
+ {
+  "id": "Q418",
+  "skill": "Common security knowledge",
+  "topic": "CORS as security",
+  "type": "Theory",
+  "difficulty": "Stretch",
+  "question": "Is CORS a security feature? How does it protect resources?",
+  "followup": ""
+ },
+ {
+  "id": "Q419",
+  "skill": "Common security knowledge",
+  "topic": "CSP",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What is Content Security Policy, its common directives, and how does it prevent XSS? Example.",
+  "followup": ""
+ },
+ {
+  "id": "Q420",
+  "skill": "Common security knowledge",
+  "topic": "CSP implementation",
+  "type": "Practical",
+  "difficulty": "Stretch",
+  "question": "Outline the steps to implement CSP in a web app.",
+  "followup": ""
+ },
+ {
+  "id": "Q421",
+  "skill": "Common security knowledge",
+  "topic": "CSRF",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What is CSRF and how do you prevent it?",
+  "followup": ""
+ },
+ {
+  "id": "Q422",
+  "skill": "Common security knowledge",
+  "topic": "XSS vs CSRF",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "Difference between XSS and CSRF?",
+  "followup": ""
+ },
+ {
+  "id": "Q423",
+  "skill": "Common security knowledge",
+  "topic": "MitM",
+  "type": "Theory",
+  "difficulty": "Core",
+  "question": "What is a man-in-the-middle attack and how do HTTPS and JS practices reduce the risk?",
+  "followup": ""
+ }
+]

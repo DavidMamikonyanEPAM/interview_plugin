@@ -1,5 +1,5 @@
 .DS_Store
 ~$*.xlsx
-interview-report-*.md
+interview-transcript-*.md
 __pycache__/
 .superpowers/
